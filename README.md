@@ -182,22 +182,43 @@ Construo o software que faz uma operação de marketing digital rodar, do clique
 
 <br/>
 
-## Cybersecurity
+## Formação
 
 <table>
   <tr>
-    <td width="50%" align="center" valign="top">
-      <img src="assets/logos/estacio.png" width="220" alt="Estácio" />
-      <h3>Pós-graduação em Cybersecurity</h3>
-      Faculdade Estácio
+    <td width="33%" align="center" valign="top">
+      <a href="https://www.anhanguera.com"><img src="assets/logos/anhanguera.png" width="200" alt="Anhanguera" /></a>
+      <h3>Engenharia de Software</h3>
+      Graduação · Anhanguera
     </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://focoscan.com"><img src="assets/logos/focoemsec.png" width="220" alt="FocoemSEC" /></a>
-      <h3>Formação em pentest</h3>
-      FocoemSEC
+    <td width="33%" align="center" valign="top">
+      <a href="https://estacio.br">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jose-cardos0/Jose-cardos0/main/assets/logos/estacio-dark.png" />
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jose-cardos0/Jose-cardos0/main/assets/logos/estacio-light.png" />
+          <img src="assets/logos/estacio-dark.png" width="200" alt="Estácio" />
+        </picture>
+      </a>
+      <h3>Cybersecurity</h3>
+      Pós-graduação · Estácio
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://focoscan.com">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jose-cardos0/Jose-cardos0/main/assets/logos/focoemsec-dark.png" />
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jose-cardos0/Jose-cardos0/main/assets/logos/focoemsec-light.png" />
+          <img src="assets/logos/focoemsec-dark.png" width="200" alt="FocoemSEC" />
+        </picture>
+      </a>
+      <h3>Pentest</h3>
+      Formação · FocoemSEC
     </td>
   </tr>
 </table>
+
+<br/>
+
+## Cybersecurity
 
 <table>
   <tr>
