@@ -152,8 +152,7 @@ Construo o software que faz uma operação de marketing digital rodar, do clique
 
 <div align="center">
 
-<img height="150" src="https://streak-stats.demolab.com?user=Jose-cardos0&theme=dark&hide_border=true&background=0D1117&ring=6366F1&fire=EC4899&currStreakLabel=A5B4FC&locale=pt_BR" alt="Sequência de contribuições de José Cleverton" />
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jose-cardos0&layout=compact&langs_count=6&hide=powershell,shell&bg_color=0d1117&title_color=a5b4fc&text_color=c9d1d9&hide_border=true&locale=pt-br" alt="Linguagens mais usadas por José Cleverton" />
+<img height="170" src="https://streak-stats.demolab.com?user=Jose-cardos0&theme=dark&hide_border=true&background=0D1117&ring=6366F1&fire=EC4899&currStreakLabel=A5B4FC&locale=pt_BR" alt="Sequência de contribuições de José Cleverton" />
 
 </div>
 
