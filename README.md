@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:6366F1,100:EC4899&text=Jos%C3%A9%20Cleverton&fontColor=ffffff&fontSize=54&fontAlignY=36&desc=Engenheiro%20de%20Software%20S%C3%AAnior%20%C2%B7%20CODENXT&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="José Cleverton — Engenheiro de Software Sênior · CODENXT" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=A5B4FC&center=true&vCenter=true&width=640&height=40&lines=Trackers+e+atribui%C3%A7%C3%A3o+de+tr%C3%A1fego;Filtro+de+tr%C3%A1fego+e+anti-bot;Apps+Web%2C+Android+e+iOS;APIs%2C+webhooks+e+gateways+de+pagamento;Automa%C3%A7%C3%A3o+com+IA%2C+n8n+e+WhatsApp;Cloudflare%2C+Vercel+e+VPS+Linux" alt="Trackers · Filtro de tráfego · Apps Web, Android e iOS · APIs e gateways · Automação com IA · Cloudflare, Vercel e VPS" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=900&color=A5B4FC&center=true&vCenter=true&width=640&height=40&lines=Trackers+e+atribui%C3%A7%C3%A3o+de+tr%C3%A1fego;Filtro+de+tr%C3%A1fego+e+anti-bot;Apps+Web%2C+Android+e+iOS;APIs%2C+webhooks+e+gateways+de+pagamento;Automa%C3%A7%C3%A3o+com+IA%2C+n8n+e+WhatsApp;Cybersecurity%2C+pentest+e+OSINT;Cloudflare%2C+Vercel+e+VPS+Linux" alt="Trackers · Filtro de tráfego · Apps Web, Android e iOS · APIs e gateways · Automação com IA · Cybersecurity, pentest e OSINT · Cloudflare, Vercel e VPS" />
 
 <br/>
 
@@ -16,7 +16,7 @@
 
 ## Sobre mim
 
-Construo o software que faz uma operação de marketing digital rodar, do clique no anúncio até a venda aprovada: trackers, funis, checkouts, apps e automações. Tudo isso está no ar com verba de verdade, em funis nos EUA, na Europa e na América Latina.
+Construo o software que faz uma operação de marketing digital rodar, do clique no anúncio até a venda aprovada: trackers, funis, checkouts, apps e automações. Tudo isso está no ar com verba de verdade, em funis nos EUA, na Europa e na América Latina. Já são mais de R$ 4,3 milhões faturados, com placas de premiação de cinco plataformas.
 
 <br/>
 
@@ -64,18 +64,24 @@ Construo o software que faz uma operação de marketing digital rodar, do clique
     <td width="58%" valign="top">
       <h3>Programador e engenheiro de produto</h3>
       <p>Não fico só no código: opero o funil inteiro. Crio o produto, cadastro nas plataformas, instalo o tracking, subo as campanhas e acompanho cada venda até o lucro.</p>
-      <p>📦 <b>Produto</b><br/>Ofertas de nutra e infoproduto: VSL, quiz, advertorial, presell, upsell e downsell.</p>
+      <p>📦 <b>Produto</b><br/>Ofertas de nutra e infoproduto: copy, edição de vídeo, VSL, quiz, advertorial, presell, upsell e downsell.</p>
       <p>🛒 <b>Plataformas</b><br/>Digistore24, ClickBank, JVZoo, BuyGoods, Cartpanda, Hotmart, Kiwify e PerfectPay.</p>
       <p>📣 <b>Tráfego</b><br/>Facebook, TikTok, Google Ads e native ads: NewsBreak, Taboola, MGID e Revcontent.</p>
       <p>📊 <b>Tracking</b><br/>Pixel e API de conversões, postback, VTurb e tracker próprio.</p>
       <p>🌎 <b>Mercados</b><br/>EUA, Alemanha, França, Espanha, Itália, Reino Unido, Austrália, México e Brasil.</p>
-      <p>🏆 <b>Resultados</b><br/>Placas Cartpanda Gold e Platinum (US$ 500 mil em faturamento) e Irvano (R$ 100 mil).</p>
+      <p>🏆 <b>Resultados</b><br/>Mais de R$ 4,3 milhões faturados, com placas de premiação de JVZoo, Cartpanda, Kiwify, Hubla e Kirvano.</p>
     </td>
     <td width="42%" valign="bottom" align="center">
-      <img src="assets/jose-direct-response.png" width="100%" alt="José Cleverton com as placas Cartpanda Gold, Cartpanda Platinum e Irvano R$ 100 mil" />
+      <img src="assets/jose-direct-response.png" width="100%" alt="José Cleverton com as placas de premiação da Cartpanda e da Kirvano" />
     </td>
   </tr>
 </table>
+
+<br/>
+
+## Conquistas
+
+<img src="assets/conquistas.png" width="100%" alt="R$ 4,37 milhões faturados com meus aplicativos, trackers, copy, edição e tráfego pago. Com placa de premiação: JVZoo R$ 2,3 milhões, Cartpanda R$ 1,3 milhão, Kiwify R$ 325 mil, Hubla R$ 247 mil e Kirvano R$ 126 mil. Explodely: R$ 78 mil." />
 
 <br/>
 
@@ -163,6 +169,56 @@ Construo o software que faz uma operação de marketing digital rodar, do clique
   <tr>
     <td><b>Infra e automação</b></td>
     <td><img src="https://skillicons.dev/icons?i=cloudflare,vercel,gcp,linux,nginx,githubactions&theme=dark" alt="Cloudflare, Vercel, Google Cloud, Linux, Nginx, GitHub Actions" /></td>
+  </tr>
+  <tr>
+    <td><b>IA</b></td>
+    <td><img src="assets/icons/ia.png" height="48" alt="Claude, GitHub Copilot, Cursor" /></td>
+  </tr>
+  <tr>
+    <td><b>Design</b></td>
+    <td><img src="assets/icons/design.png" height="48" alt="Photoshop, Illustrator, Figma, CorelDRAW, Canva" /></td>
+  </tr>
+</table>
+
+<br/>
+
+## Cybersecurity
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="assets/logos/estacio.png" width="220" alt="Estácio" />
+      <h3>Pós-graduação em Cybersecurity</h3>
+      Faculdade Estácio
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://focoscan.com"><img src="assets/logos/focoemsec.png" width="220" alt="FocoemSEC" /></a>
+      <h3>Formação em pentest</h3>
+      FocoemSEC
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎯 Pentest</h3>
+      Testes de invasão contratados em sites, APIs e gateways de pagamento.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔎 OSINT</h3>
+      Investigação com fontes abertas: empresas, domínios e infraestrutura.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🕶️ Dark web</h3>
+      Navegação e coleta de inteligência com segurança operacional.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛡️ Defesa</h3>
+      Cloudflare, WAF e anti-bot protegendo os meus próprios produtos.
+    </td>
   </tr>
 </table>
 
