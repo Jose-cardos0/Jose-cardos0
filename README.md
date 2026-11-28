@@ -22,226 +22,89 @@ Construo o software que faz uma operação de marketing digital rodar, do clique
 
 ## O que eu faço
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📊 Trackers e atribuição</h3>
-      Cliques, vendas e ROI por anúncio. Meta, NewsBreak, MGID, Taboola, VTurb e postback server-side.
-    </td>
-    <td width="50%" valign="top">
-      <h3>🛡️ Cloakers e anti-bot</h3>
-      Filtragem de tráfego na borda, com fingerprint TLS, Cloudflare e VPS própria.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📱 Apps Web, Android e iOS</h3>
-      PWAs, painéis e SaaS em React e Next.js, com login, assinatura e notificações.
-    </td>
-    <td width="50%" valign="top">
-      <h3>💳 APIs e gateways</h3>
-      Checkouts e webhooks com Digistore24, JVZoo, Hotmart, Kiwify, Cartpanda, PerfectPay e Stripe.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🤖 Automação e IA</h3>
-      Remarketing por e-mail, SMS, WhatsApp e voz com IA. Fluxos em n8n, agentes e MCP.
-    </td>
-    <td width="50%" valign="top">
-      <h3>☁️ Infra e segurança</h3>
-      Cloudflare, Vercel, Google Cloud e VPS Linux. Deploy, backup e monitoramento.
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://codenxt.com.br"><img src="assets/cards/servico-trackers.webp" width="410" alt="Trackers e atribuição: cliques, vendas e ROI por anúncio. Meta, NewsBreak, MGID, Taboola, VTurb e postback server-side." /></a>
+  <a href="https://codenxt.com.br"><img src="assets/cards/servico-cloakers.webp" width="410" alt="Cloakers e anti-bot: filtragem de tráfego na borda, com fingerprint TLS, Cloudflare e VPS própria." /></a>
+  <a href="https://codenxt.com.br"><img src="assets/cards/servico-apps.webp" width="410" alt="Apps Web, Android e iOS: PWAs, painéis e SaaS em React e Next.js, com login, assinatura e notificações." /></a>
+  <a href="https://codenxt.com.br"><img src="assets/cards/servico-apis.webp" width="410" alt="APIs e gateways: checkouts e webhooks com Digistore24, JVZoo, Hotmart, Kiwify, Cartpanda, PerfectPay e Stripe." /></a>
+  <a href="https://codenxt.com.br"><img src="assets/cards/servico-automacao.webp" width="410" alt="Automação e IA: remarketing por e-mail, SMS, WhatsApp e voz com IA. Fluxos em n8n, agentes e MCP." /></a>
+  <a href="https://codenxt.com.br"><img src="assets/cards/servico-infra.webp" width="410" alt="Infra e segurança: Cloudflare, Vercel, Google Cloud e VPS Linux. Deploy, backup e monitoramento." /></a>
+</p>
 
 <br/>
 
 ## Direct Response
 
-<table>
-  <tr>
-    <td width="58%" valign="top">
-      <h3>Programador e engenheiro de produto</h3>
-      <p>Não fico só no código: opero o funil inteiro. Crio o produto, cadastro nas plataformas, instalo o tracking, subo as campanhas e acompanho cada venda até o lucro.</p>
-      <p>📦 <b>Produto</b><br/>Ofertas de nutra e infoproduto: copy, edição de vídeo, VSL, quiz, advertorial, presell, upsell e downsell.</p>
-      <p>🛒 <b>Plataformas</b><br/>Digistore24, ClickBank, JVZoo, BuyGoods, Cartpanda, Hotmart, Kiwify e PerfectPay.</p>
-      <p>📣 <b>Tráfego</b><br/>Facebook, TikTok, Google Ads e native ads: NewsBreak, Taboola, MGID e Revcontent.</p>
-      <p>📊 <b>Tracking</b><br/>Pixel e API de conversões, postback, VTurb e tracker próprio.</p>
-      <p>🌎 <b>Mercados</b><br/>EUA, Alemanha, França, Espanha, Itália, Reino Unido, Austrália, México e Brasil.</p>
-      <p>🏆 <b>Resultados</b><br/>Mais de R$ 4,3 milhões faturados, com placas de premiação de JVZoo, Cartpanda, Kiwify, Hubla e Kirvano.</p>
-    </td>
-    <td width="42%" valign="bottom" align="center">
-      <img src="assets/jose-direct-response.png" width="100%" alt="José Cleverton com as placas de premiação da Cartpanda e da Kirvano" />
-    </td>
-  </tr>
-</table>
+<a href="assets/cards/direct-response-foto.webp"><picture><source media="(min-width: 1280px)" srcset="https://raw.githubusercontent.com/Jose-cardos0/Jose-cardos0/main/assets/cards/direct-response-foto.webp 2x" /><img align="right" src="assets/cards/px.png" alt="" /></picture></a>
 
-<br/>
+### Programador e engenheiro de produto
+
+Não fico só no código: opero o funil inteiro. Crio o produto, cadastro nas plataformas, instalo o tracking, subo as campanhas e acompanho cada venda até o lucro.
+
+📦 **Produto**<br/>Ofertas de nutra e infoproduto: copy, edição de vídeo, VSL, quiz, advertorial, presell, upsell e downsell.
+
+🛒 **Plataformas**<br/>Digistore24, ClickBank, JVZoo, BuyGoods, Cartpanda, Hotmart, Kiwify e PerfectPay.
+
+📣 **Tráfego**<br/>Facebook, TikTok, Google Ads e native ads: NewsBreak, Taboola, MGID e Revcontent.
+
+📊 **Tracking**<br/>Pixel e API de conversões, postback, VTurb e tracker próprio.
+
+🌎 **Mercados**<br/>EUA, Alemanha, França, Espanha, Itália, Reino Unido, Austrália, México e Brasil.
+
+🏆 **Resultados**<br/>Mais de R$ 4,3 milhões faturados, com placas de premiação de JVZoo, Cartpanda, Kiwify, Hubla e Kirvano.
+
+<p align="center"><a href="assets/cards/direct-response-foto.webp"><picture><source media="(min-width: 1280px)" srcset="https://raw.githubusercontent.com/Jose-cardos0/Jose-cardos0/main/assets/cards/px-largo.png" /><img src="assets/cards/direct-response-foto.webp" width="340" alt="José Cleverton com as placas de premiação da Cartpanda e da Kirvano" /></picture></a></p>
 
 ## Conquistas
 
-<img src="assets/conquistas.png" width="100%" alt="R$ 4,37 milhões faturados com meus aplicativos, trackers, copy, edição e tráfego pago. Com placa de premiação: JVZoo R$ 2,3 milhões, Cartpanda R$ 1,3 milhão, Kiwify R$ 325 mil, Hubla R$ 247 mil e Kirvano R$ 126 mil. Explodely: R$ 78 mil." />
+<a href="assets/conquistas.png"><picture><source media="(min-width: 1012px)" srcset="https://raw.githubusercontent.com/Jose-cardos0/Jose-cardos0/main/assets/conquistas.png" /><img src="assets/cards/conquistas-mobile.webp" width="100%" alt="R$ 4,37 milhões faturados com meus aplicativos, trackers, copy, edição e tráfego pago. Com placa de premiação: JVZoo R$ 2,3 milhões, Cartpanda R$ 1,3 milhão, Kiwify R$ 325 mil, Hubla R$ 247 mil e Kirvano R$ 126 mil. Explodely: R$ 78 mil." /></picture></a>
 
 <br/>
 
 ## Projetos em destaque
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://www.afiliadoanalytics.com.br"><img src="assets/afiliado-analytics.jpg" width="100%" alt="Tela do Afiliado Analytics" /></a>
-      <h3>📈 <a href="https://www.afiliadoanalytics.com.br">Afiliado Analytics</a></h3>
-      Ecossistema com 13 ferramentas para afiliados da Amazon, Shopee e Mercado Livre: automação de grupos de WhatsApp, links com prévia de imagem e proteção contra bloqueios.
-      <br/><br/>
-      <img src="https://img.shields.io/badge/Next.js_15-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js 15" />
-      <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
-      <img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
-      <img src="https://img.shields.io/badge/Mercado_Pago-00B1EA?style=flat-square&logo=mercadopago&logoColor=white" alt="Mercado Pago" />
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://www.autsend.com.br"><img src="assets/autsend.jpg" width="100%" alt="Tela do Autsend" /></a>
-      <h3>🚀 <a href="https://www.autsend.com.br">Autsend</a></h3>
-      Recuperação de carrinho abandonado e remarketing no automático: e-mail, SMS, WhatsApp, ligação com IA e CRM. Tem servidor MCP próprio.
-      <br/><br/>
-      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-      <img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white" alt="Firebase" />
-      <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
-      <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" alt="Stripe" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://www.jurisaut.com.br"><img src="assets/jurisaut.jpg" width="100%" alt="Tela do JurisAut" /></a>
-      <h3>⚖️ <a href="https://www.jurisaut.com.br">JurisAut</a></h3>
-      O escritório de advocacia inteiro num sistema só: WhatsApp, prazos, contratos e portal do cliente.
-      <br/><br/>
-      <img src="https://img.shields.io/badge/Next.js_15-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js 15" />
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/Tailwind_v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind v4" />
-      <img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white" alt="Firebase" />
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://app.trakingcaps.com"><img src="assets/traking-caps.jpg" width="100%" alt="Tela do Traking Caps" /></a>
-      <h3>📊 <a href="https://app.trakingcaps.com">Traking Caps</a></h3>
-      Rastreamento de anúncios e vendas multi-tenant, no estilo RedTrack. Integra Meta, NewsBreak, MGID, TrafficJunky, VTurb e Digistore24, e roda com verba real.
-      <br/><br/>
-      <img src="https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js 16" />
-      <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
-      <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://cloakercaps.com"><img src="assets/cloaker-caps.jpg" width="100%" alt="Tela do Cloaker Caps" /></a>
-      <h3>🛡️ <a href="https://cloakercaps.com">Cloaker Caps</a></h3>
-      Filtro de tráfego multi-tenant: proxy próprio em Go com fingerprint TLS (JA3/JA4) e motor que pontua cada visita.
-      <br/><br/>
-      <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
-      <img src="https://img.shields.io/badge/Hono-E36002?style=flat-square&logo=hono&logoColor=white" alt="Hono" />
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-      <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧩 E mais</h3>
-      <p><b>CodeAds</b><br/>Campanhas de Facebook Ads em lote pela Marketing API.</p>
-      <p><b>Gestão industrial</b><br/>Frota de tanques de leite, financeiro, compras e currículos de uma indústria de laticínios.</p>    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://www.afiliadoanalytics.com.br"><img src="assets/cards/projeto-afiliado-analytics.webp" width="410" alt="Afiliado Analytics: ecossistema com 13 ferramentas para afiliados da Amazon, Shopee e Mercado Livre. Next.js 15, Supabase e Mercado Pago." /></a>
+  <a href="https://www.autsend.com.br"><img src="assets/cards/projeto-autsend.webp" width="410" alt="Autsend: recuperação de carrinho abandonado e remarketing no automático, com servidor MCP próprio. React, Firebase, n8n e Stripe." /></a>
+  <a href="https://www.jurisaut.com.br"><img src="assets/cards/projeto-jurisaut.webp" width="410" alt="JurisAut: o escritório de advocacia inteiro num sistema só. Next.js 15, TypeScript e Firebase." /></a>
+  <a href="https://app.trakingcaps.com"><img src="assets/cards/projeto-traking-caps.webp" width="410" alt="Traking Caps: rastreamento de anúncios e vendas multi-tenant, no estilo RedTrack. Next.js 16, Supabase e Vercel." /></a>
+  <a href="https://cloakercaps.com"><img src="assets/cards/projeto-cloaker-caps.webp" width="410" alt="Cloaker Caps: filtro de tráfego multi-tenant com proxy próprio em Go e fingerprint TLS. Go, Hono, Next.js e Supabase." /></a>
+  <a href="https://codenxt.com.br"><img src="assets/cards/projeto-mais.webp" width="410" alt="E mais: CodeAds, campanhas de Facebook Ads em lote pela Marketing API; e gestão industrial de uma indústria de laticínios." /></a>
+</p>
 
 <br/>
 
 ## Tecnologias
 
-<table>
-  <tr>
-    <td><b>Linguagens</b></td>
-    <td><img src="https://skillicons.dev/icons?i=ts,js,go,python,php,html,css,bash&theme=dark" alt="TypeScript, JavaScript, Go, Python, PHP, HTML, CSS, Bash" /></td>
-  </tr>
-  <tr>
-    <td><b>Front-end</b></td>
-    <td><img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind&theme=dark" alt="React, Next.js, Vite, Tailwind CSS" /></td>
-  </tr>
-  <tr>
-    <td><b>Back-end e dados</b></td>
-    <td><img src="https://skillicons.dev/icons?i=nodejs,express,supabase,firebase,postgres&theme=dark" alt="Node.js, Express, Supabase, Firebase, PostgreSQL" /></td>
-  </tr>
-  <tr>
-    <td><b>Infra e automação</b></td>
-    <td><img src="https://skillicons.dev/icons?i=cloudflare,vercel,gcp,linux,nginx,githubactions&theme=dark" alt="Cloudflare, Vercel, Google Cloud, Linux, Nginx, GitHub Actions" /></td>
-  </tr>
-  <tr>
-    <td><b>IA</b></td>
-    <td><img src="assets/icons/ia.png" height="48" alt="Claude, GitHub Copilot, Cursor" /></td>
-  </tr>
-  <tr>
-    <td><b>Design</b></td>
-    <td><img src="assets/icons/design.png" height="48" alt="Photoshop, Illustrator, Figma, CorelDRAW, Canva" /></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="assets/cards/tec-linguagens.webp" width="410" alt="Linguagens: TypeScript, JavaScript, Go, Python, PHP, HTML, CSS e Bash" />
+  <img src="assets/cards/tec-frontend.webp" width="410" alt="Front-end: React, Next.js, Vite e Tailwind CSS" />
+  <img src="assets/cards/tec-backend.webp" width="410" alt="Back-end e dados: Node.js, Express, Supabase, Firebase e PostgreSQL" />
+  <img src="assets/cards/tec-infra.webp" width="410" alt="Infra e automação: Cloudflare, Vercel, Google Cloud, Linux, Nginx e GitHub Actions" />
+  <img src="assets/cards/tec-ia.webp" width="410" alt="IA: Claude, GitHub Copilot e Cursor" />
+  <img src="assets/cards/tec-design.webp" width="410" alt="Design: Photoshop, Illustrator, Figma, CorelDRAW e Canva" />
+</p>
 
 <br/>
 
 ## Formação
 
-<table>
-  <tr>
-    <td width="33%" align="center" valign="top">
-      <a href="https://www.anhanguera.com"><img src="assets/logos/anhanguera.png" width="200" alt="Anhanguera" /></a>
-      <h3>Engenharia de Software</h3>
-      Graduação · Anhanguera
-    </td>
-    <td width="33%" align="center" valign="top">
-      <a href="https://estacio.br">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jose-cardos0/Jose-cardos0/main/assets/logos/estacio-dark.png" />
-          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jose-cardos0/Jose-cardos0/main/assets/logos/estacio-light.png" />
-          <img src="assets/logos/estacio-dark.png" width="200" alt="Estácio" />
-        </picture>
-      </a>
-      <h3>Cybersecurity</h3>
-      Pós-graduação · Estácio
-    </td>
-    <td width="33%" align="center" valign="top">
-      <a href="https://focoscan.com">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jose-cardos0/Jose-cardos0/main/assets/logos/focoemsec-dark.png" />
-          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jose-cardos0/Jose-cardos0/main/assets/logos/focoemsec-light.png" />
-          <img src="assets/logos/focoemsec-dark.png" width="200" alt="FocoemSEC" />
-        </picture>
-      </a>
-      <h3>Pentest</h3>
-      Formação · FocoemSEC
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://www.anhanguera.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jose-cardos0/Jose-cardos0/main/assets/cards/formacao-anhanguera-dark.webp" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jose-cardos0/Jose-cardos0/main/assets/cards/formacao-anhanguera-light.webp" /><img src="assets/cards/formacao-anhanguera-dark.webp" width="270" alt="Engenharia de Software, graduação na Anhanguera" /></picture></a>
+  <a href="https://estacio.br"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jose-cardos0/Jose-cardos0/main/assets/cards/formacao-estacio-dark.webp" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jose-cardos0/Jose-cardos0/main/assets/cards/formacao-estacio-light.webp" /><img src="assets/cards/formacao-estacio-dark.webp" width="270" alt="Cybersecurity, pós-graduação na Estácio" /></picture></a>
+  <a href="https://focoscan.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jose-cardos0/Jose-cardos0/main/assets/cards/formacao-focoemsec-dark.webp" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jose-cardos0/Jose-cardos0/main/assets/cards/formacao-focoemsec-light.webp" /><img src="assets/cards/formacao-focoemsec-dark.webp" width="270" alt="Pentest, formação no FocoemSEC" /></picture></a>
+</p>
 
 <br/>
 
 ## Cybersecurity
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎯 Pentest</h3>
-      Testes de invasão contratados em sites, APIs e gateways de pagamento.
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔎 OSINT</h3>
-      Investigação com fontes abertas: empresas, domínios e infraestrutura.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🕶️ Dark web</h3>
-      Navegação e coleta de inteligência com segurança operacional.
-    </td>
-    <td width="50%" valign="top">
-      <h3>🛡️ Defesa</h3>
-      Cloudflare, WAF e anti-bot protegendo os meus próprios produtos.
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="assets/cards/cyber-pentest.webp" width="410" alt="Pentest: testes de invasão contratados em sites, APIs e gateways de pagamento." />
+  <img src="assets/cards/cyber-osint.webp" width="410" alt="OSINT: investigação com fontes abertas, empresas, domínios e infraestrutura." />
+  <img src="assets/cards/cyber-darkweb.webp" width="410" alt="Dark web: navegação e coleta de inteligência com segurança operacional." />
+  <img src="assets/cards/cyber-defesa.webp" width="410" alt="Defesa: Cloudflare, WAF e anti-bot protegendo os meus próprios produtos." />
+</p>
 
 <br/>
 
