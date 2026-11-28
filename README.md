@@ -57,6 +57,28 @@ Construo o software que faz uma operação de marketing digital rodar, do clique
 
 <br/>
 
+## Direct Response
+
+<table>
+  <tr>
+    <td width="58%" valign="top">
+      <h3>Programador e engenheiro de produto</h3>
+      <p>Não fico só no código: opero o funil inteiro. Crio o produto, cadastro nas plataformas, instalo o tracking, subo as campanhas e acompanho cada venda até o lucro.</p>
+      <p>📦 <b>Produto</b><br/>Ofertas de nutra e infoproduto: VSL, quiz, advertorial, presell, upsell e downsell.</p>
+      <p>🛒 <b>Plataformas</b><br/>Digistore24, ClickBank, JVZoo, BuyGoods, Cartpanda, Hotmart, Kiwify e PerfectPay.</p>
+      <p>📣 <b>Tráfego</b><br/>Facebook, TikTok, Google Ads e native ads: NewsBreak, Taboola, MGID e Revcontent.</p>
+      <p>📊 <b>Tracking</b><br/>Pixel e API de conversões, postback, VTurb e tracker próprio.</p>
+      <p>🌎 <b>Mercados</b><br/>EUA, Alemanha, França, Espanha, Itália, Reino Unido, Austrália, México e Brasil.</p>
+      <p>🏆 <b>Resultados</b><br/>Placas Cartpanda Gold e Platinum (US$ 500 mil em faturamento) e Irvano (R$ 100 mil).</p>
+    </td>
+    <td width="42%" valign="bottom" align="center">
+      <img src="assets/jose-direct-response.png" width="100%" alt="José Cleverton com as placas Cartpanda Gold, Cartpanda Platinum e Irvano R$ 100 mil" />
+    </td>
+  </tr>
+</table>
+
+<br/>
+
 ## Projetos em destaque
 
 <table>
@@ -117,9 +139,7 @@ Construo o software que faz uma operação de marketing digital rodar, do clique
     <td width="50%" valign="top">
       <h3>🧩 E mais</h3>
       <p><b>CodeAds</b><br/>Campanhas de Facebook Ads em lote pela Marketing API.</p>
-      <p><b>Gestão industrial</b><br/>Frota de tanques de leite, financeiro, compras e currículos de uma indústria de laticínios.</p>
-      <p><b>Funis internacionais</b><br/>VSL, quiz e upsell rodando nos EUA, na Europa, na Austrália e na América Latina.</p>
-    </td>
+      <p><b>Gestão industrial</b><br/>Frota de tanques de leite, financeiro, compras e currículos de uma indústria de laticínios.</p>    </td>
   </tr>
 </table>
 
