@@ -73,7 +73,7 @@ Não fico só no código: opero o funil inteiro. Crio o produto, cadastro nas pl
   <a href="https://fireon.com.br"><img src="assets/cards/projeto-fireon.webp" width="410" alt="Fireon: aquece chips de WhatsApp no automático, em 5 fases ao longo de cerca de 3 semanas, para disparar campanhas sem bloqueio. React, Supabase, Vercel e n8n." /></a>
   <a href="https://leadpull.com.br"><img src="assets/cards/projeto-leadpull.webp" width="410" alt="LeadPull: extrator de leads do WhatsApp, lista os grupos e exporta os membros em CSV e Excel. React 19, Supabase e Tailwind v4." /></a>
   <a href="https://natville.com.br"><img src="assets/cards/projeto-natville.webp" width="410" alt="Natville: site institucional da indústria de laticínios e os sistemas internos de frota de tanques de leite, financeiro, compras e currículos. React, TypeScript e Firebase." /></a>
-  <a href="https://codenxt.com.br"><img src="assets/cards/projeto-mais.webp" width="410" alt="E mais: CodeAds, campanhas de Facebook Ads em lote pela Marketing API; presells e páginas de oferta em vários idiomas para funis de direct response." /></a>
+  <a href="https://codenxt.com.br"><img src="assets/cards/projeto-mais-v2.webp" width="410" alt="E mais: CodeAds, campanhas de Facebook Ads em lote pela Marketing API; presells e páginas de oferta em vários idiomas para funis de direct response." /></a>
 </p>
 
 <br/>
