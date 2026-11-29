@@ -57,7 +57,7 @@ Não fico só no código: opero o funil inteiro. Crio o produto, cadastro nas pl
 
 ## Conquistas
 
-<a href="assets/conquistas.png"><picture><source media="(min-width: 1012px)" srcset="https://raw.githubusercontent.com/Jose-cardos0/Jose-cardos0/main/assets/conquistas.png" /><img src="assets/cards/conquistas-mobile.webp" width="100%" alt="R$ 4,37 milhões faturados com meus aplicativos, trackers, copy, edição e tráfego pago. Com placa de premiação: JVZoo R$ 2,3 milhões, Cartpanda R$ 1,3 milhão, Kiwify R$ 325 mil, Hubla R$ 247 mil e Kirvano R$ 126 mil. Explodely: R$ 78 mil." /></picture></a>
+<a href="assets/conquistas-v2.png"><picture><source media="(min-width: 1012px)" srcset="https://raw.githubusercontent.com/Jose-cardos0/Jose-cardos0/main/assets/conquistas-v2.png" /><img src="assets/cards/conquistas-mobile-v2.webp" width="100%" alt="R$ 4,37 milhões faturados com meus aplicativos, trackers, copy, edição e tráfego pago. JVZoo: R$ 2,3 milhões (Arcan Affiliates). Com placa de premiação: Cartpanda R$ 1,3 milhão, Kiwify R$ 325 mil, Hubla R$ 247 mil e Kirvano R$ 126 mil. Explodely: R$ 78 mil." /></picture></a>
 
 <br/>
 
