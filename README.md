@@ -23,12 +23,12 @@ Construo o software que faz uma operação de marketing digital rodar, do clique
 ## O que eu faço
 
 <p align="center">
-  <a href="https://codenxt.com.br"><img src="assets/cards/servico-trackers.webp" width="410" alt="Trackers e atribuição: cliques, vendas e ROI por anúncio. Meta, NewsBreak, MGID, Taboola, VTurb e postback server-side." /></a>
-  <a href="https://codenxt.com.br"><img src="assets/cards/servico-cloakers.webp" width="410" alt="Cloakers e anti-bot: filtragem de tráfego na borda, com fingerprint TLS, Cloudflare e VPS própria." /></a>
-  <a href="https://codenxt.com.br"><img src="assets/cards/servico-apps.webp" width="410" alt="Apps Web, Android e iOS: PWAs, painéis e SaaS em React e Next.js, com login, assinatura e notificações." /></a>
-  <a href="https://codenxt.com.br"><img src="assets/cards/servico-apis.webp" width="410" alt="APIs e gateways: checkouts e webhooks com Digistore24, JVZoo, Hotmart, Kiwify, Cartpanda, PerfectPay e Stripe." /></a>
-  <a href="https://codenxt.com.br"><img src="assets/cards/servico-automacao.webp" width="410" alt="Automação e IA: remarketing por e-mail, SMS, WhatsApp e voz com IA. Fluxos em n8n, agentes e MCP." /></a>
-  <a href="https://codenxt.com.br"><img src="assets/cards/servico-infra.webp" width="410" alt="Infra e segurança: Cloudflare, Vercel, Google Cloud e VPS Linux. Deploy, backup e monitoramento." /></a>
+  <a href="https://codenxt.com.br"><img src="assets/cards/servico-trackers-v2.webp" width="410" alt="Trackers e atribuição: cliques, vendas e ROI por anúncio. Meta, NewsBreak, MGID, Taboola, VTurb e postback server-side." /></a>
+  <a href="https://codenxt.com.br"><img src="assets/cards/servico-cloakers-v2.webp" width="410" alt="Cloakers e anti-bot: filtragem de tráfego na borda, com fingerprint TLS, Cloudflare e VPS própria." /></a>
+  <a href="https://codenxt.com.br"><img src="assets/cards/servico-apps-v2.webp" width="410" alt="Apps Web, Android e iOS: PWAs, painéis e SaaS em React e Next.js, com login, assinatura e notificações." /></a>
+  <a href="https://codenxt.com.br"><img src="assets/cards/servico-apis-v2.webp" width="410" alt="APIs e gateways: checkouts e webhooks com Digistore24, JVZoo, Hotmart, Kiwify, Cartpanda, PerfectPay e Stripe." /></a>
+  <a href="https://codenxt.com.br"><img src="assets/cards/servico-automacao-v2.webp" width="410" alt="Automação e IA: remarketing por e-mail, SMS, WhatsApp e voz com IA. Fluxos em n8n, agentes e MCP." /></a>
+  <a href="https://codenxt.com.br"><img src="assets/cards/servico-infra-v2.webp" width="410" alt="Infra e segurança: Cloudflare, Vercel, Google Cloud e VPS Linux. Deploy, backup e monitoramento." /></a>
 </p>
 
 <br/>
@@ -104,10 +104,10 @@ Não fico só no código: opero o funil inteiro. Crio o produto, cadastro nas pl
 ## Cybersecurity
 
 <p align="center">
-  <img src="assets/cards/cyber-pentest.webp" width="410" alt="Pentest: testes de invasão contratados em sites, APIs e gateways de pagamento." />
-  <img src="assets/cards/cyber-osint.webp" width="410" alt="OSINT: investigação com fontes abertas, empresas, domínios e infraestrutura." />
-  <img src="assets/cards/cyber-darkweb.webp" width="410" alt="Dark web: navegação e coleta de inteligência com segurança operacional." />
-  <img src="assets/cards/cyber-defesa.webp" width="410" alt="Defesa: Cloudflare, WAF e anti-bot protegendo os meus próprios produtos." />
+  <img src="assets/cards/cyber-pentest-v2.webp" width="410" alt="Pentest: testes de invasão contratados em sites, APIs e gateways de pagamento." />
+  <img src="assets/cards/cyber-osint-v2.webp" width="410" alt="OSINT: investigação com fontes abertas, empresas, domínios e infraestrutura." />
+  <img src="assets/cards/cyber-darkweb-v2.webp" width="410" alt="Dark web: navegação e coleta de inteligência com segurança operacional." />
+  <img src="assets/cards/cyber-defesa-v2.webp" width="410" alt="Defesa: Cloudflare, WAF e anti-bot protegendo os meus próprios produtos." />
 </p>
 
 <br/>
