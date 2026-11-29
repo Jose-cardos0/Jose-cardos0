@@ -69,7 +69,11 @@ Não fico só no código: opero o funil inteiro. Crio o produto, cadastro nas pl
   <a href="https://www.jurisaut.com.br"><img src="assets/cards/projeto-jurisaut.webp" width="410" alt="JurisAut: o escritório de advocacia inteiro num sistema só. Next.js 15, TypeScript e Firebase." /></a>
   <a href="https://app.trakingcaps.com"><img src="assets/cards/projeto-traking-caps.webp" width="410" alt="Traking Caps: rastreamento de anúncios e vendas multi-tenant, no estilo RedTrack. Next.js 16, Supabase e Vercel." /></a>
   <a href="https://cloakercaps.com"><img src="assets/cards/projeto-cloaker-caps.webp" width="410" alt="Cloaker Caps: filtro de tráfego multi-tenant com proxy próprio em Go e fingerprint TLS. Go, Hono, Next.js e Supabase." /></a>
-  <a href="https://codenxt.com.br"><img src="assets/cards/projeto-mais.webp" width="410" alt="E mais: CodeAds, campanhas de Facebook Ads em lote pela Marketing API; e gestão industrial de uma indústria de laticínios." /></a>
+  <a href="https://onlynex.com.br"><img src="assets/cards/projeto-onlynex.webp" width="410" alt="OnlyNex: plataforma de conteúdo exclusivo com chat por IA, personas com memória de cada cliente, conversa por voz e passes pagos pelo Stripe. React, Firebase, Stripe e n8n." /></a>
+  <a href="https://fireon.com.br"><img src="assets/cards/projeto-fireon.webp" width="410" alt="Fireon: aquece chips de WhatsApp no automático, em 5 fases ao longo de cerca de 3 semanas, para disparar campanhas sem bloqueio. React, Supabase, Vercel e n8n." /></a>
+  <a href="https://leadpull.com.br"><img src="assets/cards/projeto-leadpull.webp" width="410" alt="LeadPull: extrator de leads do WhatsApp, lista os grupos e exporta os membros em CSV e Excel. React 19, Supabase e Tailwind v4." /></a>
+  <a href="https://natville.com.br"><img src="assets/cards/projeto-natville.webp" width="410" alt="Natville: site institucional da indústria de laticínios e os sistemas internos de frota de tanques de leite, financeiro, compras e currículos. React, TypeScript e Firebase." /></a>
+  <a href="https://codenxt.com.br"><img src="assets/cards/projeto-mais.webp" width="410" alt="E mais: CodeAds, campanhas de Facebook Ads em lote pela Marketing API; presells e páginas de oferta em vários idiomas para funis de direct response." /></a>
 </p>
 
 <br/>
